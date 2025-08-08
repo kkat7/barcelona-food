@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8bfd90f08877525689c57500f3557368 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_8bfd90f08877525689c57500f3557368" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8bfd90f08877525689c57500f3557368 = L.map(
+                "map_8bfd90f08877525689c57500f3557368",
+                {
+                    center: [41.3851, 2.1734],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 13,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ad642e45ed0194d61e208175bbd60157 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var marker_899fb3c3393cbf9ab31ea51ee702e531 = L.marker(
+                [41.3891, 2.1675],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_7ae3c482b80ed706e2ecca59775458e6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_899fb3c3393cbf9ab31ea51ee702e531.setIcon(icon_7ae3c482b80ed706e2ecca59775458e6);
+        
+    
+        var popup_dcf4b0f33b94c240cb6e1d48989be911 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_67c8d4d998a067d32238f216e93656bb = $(`<div id="html_67c8d4d998a067d32238f216e93656bb" style="width: 100.0%; height: 100.0%;"><b>Dole Café</b><br>Легендарный кофе dole</div>`)[0];
+            popup_dcf4b0f33b94c240cb6e1d48989be911.setContent(html_67c8d4d998a067d32238f216e93656bb);
+        
+
+        marker_899fb3c3393cbf9ab31ea51ee702e531.bindPopup(popup_dcf4b0f33b94c240cb6e1d48989be911)
+        ;
+
+        
+    
+    
+            var marker_83a3fee58826799047d3a26293339c8f = L.marker(
+                [41.3858, 2.1754],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_9aa7c1f4e035699b5091f721aba0c77a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_83a3fee58826799047d3a26293339c8f.setIcon(icon_9aa7c1f4e035699b5091f721aba0c77a);
+        
+    
+        var popup_fb1b0e51ab37433740874f099be09196 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_11f5669394925a23aacc5fe0152a8e19 = $(`<div id="html_11f5669394925a23aacc5fe0152a8e19" style="width: 100.0%; height: 100.0%;"><b>La Colmena</b><br>Кондитерская с чу́чо и меренгами</div>`)[0];
+            popup_fb1b0e51ab37433740874f099be09196.setContent(html_11f5669394925a23aacc5fe0152a8e19);
+        
+
+        marker_83a3fee58826799047d3a26293339c8f.bindPopup(popup_fb1b0e51ab37433740874f099be09196)
+        ;
+
+        
+    
+    
+            var marker_0e958b939f283b13698920bca54b44d8 = L.marker(
+                [41.398, 2.1575],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_dc5e7d5516be5c6255b8cdcfb1cd266b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_0e958b939f283b13698920bca54b44d8.setIcon(icon_dc5e7d5516be5c6255b8cdcfb1cd266b);
+        
+    
+        var popup_5b1fbd5a72d0c5a1c4ed28128c7df37e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fb89bf29597212f95a19bf93eee70d4d = $(`<div id="html_fb89bf29597212f95a19bf93eee70d4d" style="width: 100.0%; height: 100.0%;"><b>Sartoria Panatieri</b><br>Пицца из топ-100 мира</div>`)[0];
+            popup_5b1fbd5a72d0c5a1c4ed28128c7df37e.setContent(html_fb89bf29597212f95a19bf93eee70d4d);
+        
+
+        marker_0e958b939f283b13698920bca54b44d8.bindPopup(popup_5b1fbd5a72d0c5a1c4ed28128c7df37e)
+        ;
+
+        
+    
+    
+            var marker_ee42d89229cc8c47ffdd8575d42f6733 = L.marker(
+                [41.3809, 2.1892],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_fc32b2b575fc7f916e9216f369f5a39f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_ee42d89229cc8c47ffdd8575d42f6733.setIcon(icon_fc32b2b575fc7f916e9216f369f5a39f);
+        
+    
+        var popup_7122ac39e49b11d7e1f67ff6f637262e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_82eca24337e93de0b53a18a8c8008352 = $(`<div id="html_82eca24337e93de0b53a18a8c8008352" style="width: 100.0%; height: 100.0%;"><b>Lucciano’s — The Moon</b><br>Арт-мороженое</div>`)[0];
+            popup_7122ac39e49b11d7e1f67ff6f637262e.setContent(html_82eca24337e93de0b53a18a8c8008352);
+        
+
+        marker_ee42d89229cc8c47ffdd8575d42f6733.bindPopup(popup_7122ac39e49b11d7e1f67ff6f637262e)
+        ;
+
+        
+    
+    
+            var marker_7b7a398d02f4a6b1c11da6787488ad1e = L.marker(
+                [41.3963, 2.1535],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_724940d3d89fa3f7513043bc0859322e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_7b7a398d02f4a6b1c11da6787488ad1e.setIcon(icon_724940d3d89fa3f7513043bc0859322e);
+        
+    
+        var popup_1ddfeab452a02524758c2b1bf26a0819 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6cf2964eab9c0f2b2bf9f8b3e798fa00 = $(`<div id="html_6cf2964eab9c0f2b2bf9f8b3e798fa00" style="width: 100.0%; height: 100.0%;"><b>Focacceria Balmesina</b><br>Фокаччи и панини</div>`)[0];
+            popup_1ddfeab452a02524758c2b1bf26a0819.setContent(html_6cf2964eab9c0f2b2bf9f8b3e798fa00);
+        
+
+        marker_7b7a398d02f4a6b1c11da6787488ad1e.bindPopup(popup_1ddfeab452a02524758c2b1bf26a0819)
+        ;
+
+        
+    
+    
+            var marker_f2447a6310939e94d6e9e9b50ca1830e = L.marker(
+                [41.3842, 2.1926],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_8a04326c1e014c7a15186b4ba3dfaddd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_f2447a6310939e94d6e9e9b50ca1830e.setIcon(icon_8a04326c1e014c7a15186b4ba3dfaddd);
+        
+    
+        var popup_aeb97321a08e1d99cdac2f2aa3ff2f9f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_82082aa0c3504df4c76aaba65c954d6a = $(`<div id="html_82082aa0c3504df4c76aaba65c954d6a" style="width: 100.0%; height: 100.0%;"><b>Las Fritas</b><br>Гурме картофель-фри</div>`)[0];
+            popup_aeb97321a08e1d99cdac2f2aa3ff2f9f.setContent(html_82082aa0c3504df4c76aaba65c954d6a);
+        
+
+        marker_f2447a6310939e94d6e9e9b50ca1830e.bindPopup(popup_aeb97321a08e1d99cdac2f2aa3ff2f9f)
+        ;
+
+        
+    
+    
+            var marker_0a6822b24cef9a0738145e69d23b8799 = L.marker(
+                [41.4062, 2.1744],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_083c82b8627dc2fc93afa71f3ad404b6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_0a6822b24cef9a0738145e69d23b8799.setIcon(icon_083c82b8627dc2fc93afa71f3ad404b6);
+        
+    
+        var popup_70e1dfd21350c05b0057a32019f94386 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_743c7f228076876c07c44071a83837e1 = $(`<div id="html_743c7f228076876c07c44071a83837e1" style="width: 100.0%; height: 100.0%;"><b>Corgi Café</b><br>Кафе с корги</div>`)[0];
+            popup_70e1dfd21350c05b0057a32019f94386.setContent(html_743c7f228076876c07c44071a83837e1);
+        
+
+        marker_0a6822b24cef9a0738145e69d23b8799.bindPopup(popup_70e1dfd21350c05b0057a32019f94386)
+        ;
+
+        
+    
+    
+            var marker_3a61257942c9d5d349179c5d31ea8005 = L.marker(
+                [41.3878, 2.1774],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_7fb353c42ec9e170f462f1f0d80ef0a9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_3a61257942c9d5d349179c5d31ea8005.setIcon(icon_7fb353c42ec9e170f462f1f0d80ef0a9);
+        
+    
+        var popup_4d73e691ecaf2d645645d08c284e8e97 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8783727297f3024eb2e308730fdd950b = $(`<div id="html_8783727297f3024eb2e308730fdd950b" style="width: 100.0%; height: 100.0%;"><b>Fismuler</b><br>Баскский чизкейк</div>`)[0];
+            popup_4d73e691ecaf2d645645d08c284e8e97.setContent(html_8783727297f3024eb2e308730fdd950b);
+        
+
+        marker_3a61257942c9d5d349179c5d31ea8005.bindPopup(popup_4d73e691ecaf2d645645d08c284e8e97)
+        ;
+
+        
+    
+    
+            var marker_b8d1761fdd1c30c4312e0a952601ef3b = L.marker(
+                [41.3823, 2.1727],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_cebc49fada1b71d1a6a15724e4452a0d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_b8d1761fdd1c30c4312e0a952601ef3b.setIcon(icon_cebc49fada1b71d1a6a15724e4452a0d);
+        
+    
+        var popup_c7df44345cb286452f4011c6c7050f45 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7bba54d3bc36addfe3e8f3d4648184a9 = $(`<div id="html_7bba54d3bc36addfe3e8f3d4648184a9" style="width: 100.0%; height: 100.0%;"><b>Granja Dulcinea</b><br>Чуррос с шоколадом</div>`)[0];
+            popup_c7df44345cb286452f4011c6c7050f45.setContent(html_7bba54d3bc36addfe3e8f3d4648184a9);
+        
+
+        marker_b8d1761fdd1c30c4312e0a952601ef3b.bindPopup(popup_c7df44345cb286452f4011c6c7050f45)
+        ;
+
+        
+    
+    
+            var marker_854e22d0e6d486e664a32ce823133952 = L.marker(
+                [41.3861, 2.1776],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_b90a15e96143946ca3d233276db1a0d4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_854e22d0e6d486e664a32ce823133952.setIcon(icon_b90a15e96143946ca3d233276db1a0d4);
+        
+    
+        var popup_7f2f566c0bb0c391cc4b08599dd8aa88 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8222eeb29e44e16931cd97ef77cdcd85 = $(`<div id="html_8222eeb29e44e16931cd97ef77cdcd85" style="width: 100.0%; height: 100.0%;"><b>Xurreria Laietana</b><br>Чуррос при тебе</div>`)[0];
+            popup_7f2f566c0bb0c391cc4b08599dd8aa88.setContent(html_8222eeb29e44e16931cd97ef77cdcd85);
+        
+
+        marker_854e22d0e6d486e664a32ce823133952.bindPopup(popup_7f2f566c0bb0c391cc4b08599dd8aa88)
+        ;
+
+        
+    
+    
+            var marker_d023d5c4fea292688eb57361d82d64f5 = L.marker(
+                [41.3774, 2.1923],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_d2b11a6403b47c0e7d8b05de57bbe7ab = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_d023d5c4fea292688eb57361d82d64f5.setIcon(icon_d2b11a6403b47c0e7d8b05de57bbe7ab);
+        
+    
+        var popup_a4c01305bf4d1b14ca774acc4fbcdbd1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f2bca3287a6c8f403e7c62efdf05ff7e = $(`<div id="html_f2bca3287a6c8f403e7c62efdf05ff7e" style="width: 100.0%; height: 100.0%;"><b>Can Solé</b><br>Паэлья из морепродуктов</div>`)[0];
+            popup_a4c01305bf4d1b14ca774acc4fbcdbd1.setContent(html_f2bca3287a6c8f403e7c62efdf05ff7e);
+        
+
+        marker_d023d5c4fea292688eb57361d82d64f5.bindPopup(popup_a4c01305bf4d1b14ca774acc4fbcdbd1)
+        ;
+
+        
+    
+    
+            var marker_7554eff9484a123aa2e013a01c882a49 = L.marker(
+                [41.3846, 2.1825],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_f785a37052fbeb1e0d14864079151f47 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_7554eff9484a123aa2e013a01c882a49.setIcon(icon_f785a37052fbeb1e0d14864079151f47);
+        
+    
+        var popup_08eacc7fbbc3b5f8067f2721f6631781 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_942defe931bb8559079ba5d2afbe5584 = $(`<div id="html_942defe931bb8559079ba5d2afbe5584" style="width: 100.0%; height: 100.0%;"><b>7 Portes</b><br>Паэлья с мясом и морепродуктами</div>`)[0];
+            popup_08eacc7fbbc3b5f8067f2721f6631781.setContent(html_942defe931bb8559079ba5d2afbe5584);
+        
+
+        marker_7554eff9484a123aa2e013a01c882a49.bindPopup(popup_08eacc7fbbc3b5f8067f2721f6631781)
+        ;
+
+        
+    
+    
+            var marker_406669923b284f77f98b4b9c26e06c94 = L.marker(
+                [41.3992, 2.2097],
+                {}
+            ).addTo(map_8bfd90f08877525689c57500f3557368);
+        
+    
+            var icon_ec76a273af847c90f11c5c91df37d3b8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_406669923b284f77f98b4b9c26e06c94.setIcon(icon_ec76a273af847c90f11c5c91df37d3b8);
+        
+    
+        var popup_7154f6978ed9ef99af4a78ce9787aeb6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4c564ef31d53240e7d355c294b1d991d = $(`<div id="html_4c564ef31d53240e7d355c294b1d991d" style="width: 100.0%; height: 100.0%;"><b>Xiringuito Escribà</b><br>Паэлья на пляже</div>`)[0];
+            popup_7154f6978ed9ef99af4a78ce9787aeb6.setContent(html_4c564ef31d53240e7d355c294b1d991d);
+        
+
+        marker_406669923b284f77f98b4b9c26e06c94.bindPopup(popup_7154f6978ed9ef99af4a78ce9787aeb6)
+        ;
+
+        
+    
+</script>
+</html>
